@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, intial-scale=1.0">
+    <title>web page</title>
+
+    <!-- external css -->
+    <link rel="stylesheet" href="index.css">
+
+    <!-- internal css -->
+    <style>
+        h1 {
+            color: black
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <center>
+            <h1 id="heading">First web page</h1>
+            <h1>Hello</h1>
+        </center>
+        <br>
+    </header>
+    <!-- inline css -->
+    <h2 style="color:skyblue">my first website</h2>
+    <p>Hello user, provide some info</p>
+    <p>hello,how are you</p>
+    <p class="about-para">i am fine</p>
+
+    <main>
+        <a href="https://www.wikipedia.org/" target="_self">View Wikipedia</a>
+        <br>
+        <a href="https://www.wikipedia.org/" target="_blank">Wikipedia</a>
+        <br>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBlrEPRPPw61MbZY_9KqQ52Pjv_IlPQvcIamw02GcMRuX8qqjrChED37c&s"
+            alt="nature image" width="200" hieght="200">
+    </main>
+
+
+    <section>
+        <!-- formating tag -->
+        <b>this is bold text</b>
+        <br>
+        <strong>this ia strong text</strong>
+        <br>
+        <i>This is Italic Text</i>
+        <br>
+        <em>This is Emphasized Text</em>
+        <br>
+        <mark>this is marked text</mark>
+        <br>
+        <small>this is marked text</small>
+        <br>
+        <u>underline text</u>
+        <br>
+        <ins>this is inserted text</ins>
+        <br>
+        <del>this is deleted text</del>
+        <br>
+        H<sub>2</sub>O
+        <br>
+        X<sup>3</sup>
+
+        <div class="bg-properties">
+
+        </div>
+        <!-- unorderd list -->
+        <h2>unordered list</h2>
+        <ul>
+            <li>Html</li>
+            <li>Css</li>
+            <li>Java scipt</li>
+        </ul>
+
+        <!-- ordered list -->
+        <h2>ordered list</h2>
+        <ol type="I" start="5">
+            <li>Html</li>
+            <li>Css</li>
+            <li>Java scipt</li>
+            <li>Reset</li>
+        </ol>
+
+        <!-- discription list -->
+        <h2>Discription list</h2>
+        <dl>
+            <dt>Html</dt>
+            <dd>this is hyper text markup</dd>
+            <dt>Css</dt>
+            <dd>this is cascading style sheet</dd>
+            <dt>Javascript</dt>
+            <dd>this is scripting language</dd>
+        </dl>
+
+        <!-- nasted list -->
+        <h2>Nasted list</h2>
+        <ul>
+            <li>web devlopment
+                <ul>
+                    <li>html</li>
+                    <li>css</li>
+                    <li>javascript</li>
+                </ul>
+            </li>
+            <li>backend
+                <ul>
+                    <li>Node js</li>
+                    <li>Mongo DB</li>
+                </ul>
+            </li>
+        </ul>
+    </section>
+
+    <section>
+        <table border="1">
+            <tr>
+                <th>Name</th>
+                <th>Roll No.</th>
+                <th>Marks</th>
+            </tr>
+
+            <tr>
+                <td>Aditya</td>
+                <td colspan="2">95.17</td>
+            </tr>
+            <tr>
+                <td>Amit</td>
+                <td>5</td>
+                <td>92.33</td>
+            </tr>
+            <tr>
+                <td rowspan="2">archit</td>
+                <td>6</td>
+                <td>92.50</td>
+            </tr>
+            <tr>
+                <td>jatin</td>
+                <td>7</td>
+            </tr>
+        </table>
+    </section>
+    <br>
+    <section>
+        <h1>Ragistration form</h1>
+        <form>
+            <label for="name">Full name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter Your Name" required>
+            <br><br>
+
+
+            <label for="email">Email ID:</label>
+            <input type="email" id="email" name="email" placeholder="Enter Your Email ID" required>
+            <br><br>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" placeholder="Enter your Password" required>
+            <br><br>
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" palceholder="Enter your Age" min="18" max="70">
+            <br><br>
+
+            <label>Gender:</label>
+            <input type="radio" id="male" name="Gender" value="male">
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="Gender" value="female">
+            <label for="Female">Female</label>
+
+            <input type="radio" id="others" name="Gender" value="others">
+            <label for="others">Others</label>
+            <br><br>
+
+            <label>Skills:</label>
+            <br>
+            <input type="checkbox" id="Html" name="skills" value="Html">
+            <label for="html">Html</label>
+            <br>
+
+            <input type="checkbox" id="css" name="skills" value="Css">
+            <label for="css">Css</label>
+            <br>
+
+            <input type="checkbox" id="js" name="skills" value="Javascript">
+            <label for="js">Javascript</label>
+            <br>
+
+            <input type="checkbox" id="react" name="skills" value="React">
+            <label for="react">React</label>
+
+            <br><br>
+            <label for="course">Course:</label>
+            <select id="course" name="course">
+                <option>Select course</option>
+                <option value="B.tech">B.tech</option>
+                <option value="M.tech">M.tech</option>
+                <option value="BBA">BBA</option>
+                <option value="BCA">BCA</option>
+            </select>
+            <br><br>
+            <label for="address">Address:</label>
+            <br>
+            <textarea type="address" id="address" name="address" placeholder="Enter your address" rows="3"
+                column="100"></textarea>
+
+            <br><br>
+
+            <button type="submit">submit</button>
+            <br>
+            <button type="reset">Reset</button>
+        </form>
+    </section>
+    <section>
+        <h2>Media Tags</h2>
+        <audio controls autoplay loop muted>
+            <source src="audio.mp3" type="audio/mp3">
+        </audio>
+        <br>
+
+        <video controls autoplay loop>
+            <source src="video.mp4" type="video/mp4">
+        </video>
+        <br>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/ktoYUycRXTA?si=ORTRyHxo4HRAGu7_"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <br>
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3535.6344714971524!2d77.59450037575021!3d27.604859976241457!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39736ce47bffc039%3A0xfe5fc3da92c6341!2sGLA%20University!5e0!3m2!1sen!2sin!4v1789639828240!5m2!1sen!2sin"
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <br>
+        <figure>
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVTe-COYqgj4x3Nwq_wu86NtlTRfUJeK3rc-2WDhhQlQ&s=10">
+            <figcaption>this is a flower image</figcaption>
+
+        </figure>
+    </section>
+    <div class="box-model">
+        <P>This is content 1</P>
+    </div>
+    <div class="box-model">
+        <p>This is content 2</p>
+    </div>
+
+    <br>
+
+    <div class="span-container">
+        <span style="background-color: blue">
+            content 1
+        </span>
+        <span style="background-color: blue">
+            content 2
+        </span>
+    </div>
+
+    <div class="button-div">
+        <button>submit</button>
+        <button>Reset</button>
+    </div>
+    <footer>
+        <p>compney@gmail.com</p>
+    </footer>
+
+</body>
+
+</html>
